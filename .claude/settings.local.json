@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(g++ --version)",
+      "Bash(npm show better-sqlite3 version)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(npm install)",
+      "Bash(npm run start:dev)",
+      "Bash(npx ng build --no-progress)",
+      "Bash(pkill -f \"ng serve\")",
+      "Bash(pkill -f \"node.*nest\")",
+      "Bash(pkill -f \"ts-node\")",
+      "Bash(fuser -k 4200/tcp 3000/tcp)"
+    ]
+  }
+}
